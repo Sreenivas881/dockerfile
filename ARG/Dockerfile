@@ -3,3 +3,4 @@ ARG course="ansible" \
     trainer="Sreenivas" \
     duration="190 hours"
 RUN echo "course: ${course}, trainer: ${trainer}, duration: ${duration}"
+CMD ["sleep", "600"]

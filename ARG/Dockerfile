@@ -1,3 +1,4 @@
+ARG version
 FROM amazonlinux:2023
 ARG course="ansible" \
     trainer="Sreenivas" \
@@ -5,5 +6,5 @@ ARG course="ansible" \
 ENV course=${course} \
     trainer=${trainer} \
     duration=${duration}
-RUN echo "course: ${course}, trainer: ${trainer}, duration: ${duration}"
+RUN echo "course: ${course}, trainer: ${trainer}, duration: ${duration} version: ${version}"
 CMD ["sleep", "600"]

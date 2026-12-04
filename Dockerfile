@@ -1,1 +1,3 @@
-FROM almalinux:9
+FROM amazonlinux:
+RUN dnf install nginx -y
+CMD ["nginx","-g", "daemon off;"]

@@ -1,4 +1,4 @@
 FROM amazonlinux:2023
-ENV course="docker" \
-    trainer="Sreenivas"
+ENV course="ansible" \
+    trainer="Sreenivas" \
     duration="190 hours"
